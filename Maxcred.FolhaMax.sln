@@ -1,0 +1,101 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.0 - Presentation", "1.0 - Presentation", "{291D36AB-176E-4834-A23E-3071BA9FC0DE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.0 - Application", "2.0 - Application", "{92E91FD6-5094-4468-A263-B5777E612F62}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.0 - Domain", "3.0 - Domain", "{8BAF01A5-1F85-4221-9519-B5B30D29CF75}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.0 - Infrastructure", "4.0 - Infrastructure", "{DD0E4F73-ABE2-4DC6-B94B-D15F938C56F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Domain", "Maxcred.FolhaMax.Domain\Maxcred.FolhaMax.Domain.csproj", "{6EC7A082-D271-41D8-9D07-783631786CD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Domain.Core", "Maxcred.FolhaMax.Domain.Core\Maxcred.FolhaMax.Domain.Core.csproj", "{FED7FEB2-25FB-4FB2-9E7B-622A3BFBBB6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Domain.Services", "Maxcred.FolhaMax.Domain.Services\Maxcred.FolhaMax.Domain.Services.csproj", "{BB093C4A-DEDD-4A89-B419-20C163A1E7C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Application", "Maxcred.FolhaMax.Application\Maxcred.FolhaMax.Application.csproj", "{E2352BB3-1BDD-48A5-B533-25AD778383B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Application.DTO", "Maxcred.FolhaMax.Application.DTO\Maxcred.FolhaMax.Application.DTO.csproj", "{9537E1A0-DB52-4E6B-9B19-92AC7323EBDE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.1 - Data", "4.1 - Data", "{03577D1C-BC8A-47BD-ABF0-AB2B1B1E4C52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Infrastructure.Data", "Maxcred.FolhaMax.Infrastructure.Data\Maxcred.FolhaMax.Infrastructure.Data.csproj", "{35600664-4917-4B75-9A71-EBD90246CAD1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Infrastructure.Repository", "Maxcred.FolhaMax.Infrastructure.Repository\Maxcred.FolhaMax.Infrastructure.Repository.csproj", "{8DFCBA71-AB34-46E3-86B3-B6A4E8571525}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.2 - CrossCutting", "4.2 - CrossCutting", "{60C61F46-08E8-4979-93AA-7B9C937E1399}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Infrastructure.CrossCutting.Adapter", "Maxcred.FolhaMax.Infrastructure.CrossCutting.Adapter\Maxcred.FolhaMax.Infrastructure.CrossCutting.Adapter.csproj", "{65EEDB28-4875-4C72-8D23-B35B9175310E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Infrastructure.CrossCutting.IOC", "Maxcred.FolhaMax.Infrastructure.CrossCutting.IOC\Maxcred.FolhaMax.Infrastructure.CrossCutting.IOC.csproj", "{246F0EEC-FC40-4ADB-934A-D36D4C7F19B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maxcred.FolhaMax.Presentation", "Maxcred.FolhaMax.Presentation\Maxcred.FolhaMax.Presentation.csproj", "{F0A1E597-2048-4151-BA81-BD61790B64C0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{A5A0213F-484E-4298-B5F5-D490867B60CD}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EC7A082-D271-41D8-9D07-783631786CD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EC7A082-D271-41D8-9D07-783631786CD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EC7A082-D271-41D8-9D07-783631786CD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EC7A082-D271-41D8-9D07-783631786CD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FED7FEB2-25FB-4FB2-9E7B-622A3BFBBB6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FED7FEB2-25FB-4FB2-9E7B-622A3BFBBB6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FED7FEB2-25FB-4FB2-9E7B-622A3BFBBB6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FED7FEB2-25FB-4FB2-9E7B-622A3BFBBB6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB093C4A-DEDD-4A89-B419-20C163A1E7C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB093C4A-DEDD-4A89-B419-20C163A1E7C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB093C4A-DEDD-4A89-B419-20C163A1E7C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB093C4A-DEDD-4A89-B419-20C163A1E7C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2352BB3-1BDD-48A5-B533-25AD778383B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2352BB3-1BDD-48A5-B533-25AD778383B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2352BB3-1BDD-48A5-B533-25AD778383B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2352BB3-1BDD-48A5-B533-25AD778383B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9537E1A0-DB52-4E6B-9B19-92AC7323EBDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9537E1A0-DB52-4E6B-9B19-92AC7323EBDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9537E1A0-DB52-4E6B-9B19-92AC7323EBDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9537E1A0-DB52-4E6B-9B19-92AC7323EBDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35600664-4917-4B75-9A71-EBD90246CAD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35600664-4917-4B75-9A71-EBD90246CAD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35600664-4917-4B75-9A71-EBD90246CAD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35600664-4917-4B75-9A71-EBD90246CAD1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DFCBA71-AB34-46E3-86B3-B6A4E8571525}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DFCBA71-AB34-46E3-86B3-B6A4E8571525}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DFCBA71-AB34-46E3-86B3-B6A4E8571525}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DFCBA71-AB34-46E3-86B3-B6A4E8571525}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65EEDB28-4875-4C72-8D23-B35B9175310E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65EEDB28-4875-4C72-8D23-B35B9175310E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65EEDB28-4875-4C72-8D23-B35B9175310E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65EEDB28-4875-4C72-8D23-B35B9175310E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{246F0EEC-FC40-4ADB-934A-D36D4C7F19B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{246F0EEC-FC40-4ADB-934A-D36D4C7F19B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{246F0EEC-FC40-4ADB-934A-D36D4C7F19B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{246F0EEC-FC40-4ADB-934A-D36D4C7F19B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0A1E597-2048-4151-BA81-BD61790B64C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0A1E597-2048-4151-BA81-BD61790B64C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0A1E597-2048-4151-BA81-BD61790B64C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0A1E597-2048-4151-BA81-BD61790B64C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6EC7A082-D271-41D8-9D07-783631786CD4} = {8BAF01A5-1F85-4221-9519-B5B30D29CF75}
+		{FED7FEB2-25FB-4FB2-9E7B-622A3BFBBB6E} = {8BAF01A5-1F85-4221-9519-B5B30D29CF75}
+		{BB093C4A-DEDD-4A89-B419-20C163A1E7C3} = {8BAF01A5-1F85-4221-9519-B5B30D29CF75}
+		{E2352BB3-1BDD-48A5-B533-25AD778383B7} = {92E91FD6-5094-4468-A263-B5777E612F62}
+		{9537E1A0-DB52-4E6B-9B19-92AC7323EBDE} = {92E91FD6-5094-4468-A263-B5777E612F62}
+		{03577D1C-BC8A-47BD-ABF0-AB2B1B1E4C52} = {DD0E4F73-ABE2-4DC6-B94B-D15F938C56F3}
+		{35600664-4917-4B75-9A71-EBD90246CAD1} = {03577D1C-BC8A-47BD-ABF0-AB2B1B1E4C52}
+		{8DFCBA71-AB34-46E3-86B3-B6A4E8571525} = {03577D1C-BC8A-47BD-ABF0-AB2B1B1E4C52}
+		{60C61F46-08E8-4979-93AA-7B9C937E1399} = {DD0E4F73-ABE2-4DC6-B94B-D15F938C56F3}
+		{65EEDB28-4875-4C72-8D23-B35B9175310E} = {60C61F46-08E8-4979-93AA-7B9C937E1399}
+		{246F0EEC-FC40-4ADB-934A-D36D4C7F19B3} = {60C61F46-08E8-4979-93AA-7B9C937E1399}
+		{F0A1E597-2048-4151-BA81-BD61790B64C0} = {291D36AB-176E-4834-A23E-3071BA9FC0DE}
+	EndGlobalSection
+EndGlobal
